@@ -22,11 +22,6 @@
 #### When we meet:
    - Sundays at 10:00 -11:00am PST (All Team Meeting)
 ```
-- 1.04 Link of comment on open role issue
-```
-- Open role [posting](Replace with LINK TO NEW COMMENT) on #6987  
-
-```
 
 ---
 https://github.com/hackforla/communities-of-practice/wiki/Open-Roles-Templates
