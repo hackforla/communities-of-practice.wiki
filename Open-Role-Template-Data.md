@@ -22,4 +22,4 @@
 ```
 
 ---
-https://github.com/hackforla/communities-of-practice/wiki/Open-Roles-Templates
+[Open Roles Templates](https://github.com/hackforla/communities-of-practice/wiki/Open-Roles-Templates)
