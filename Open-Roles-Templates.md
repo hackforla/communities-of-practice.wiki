@@ -1,16 +1,21 @@
 Open Roles Templates
 
 
-### Slack Messages
+### Community of Practice Slack Channels
+- [#admin](Replace with LINK TO ADMIN COMMUNITY OF PRACTICE LINK)
+- [#data-science](https://app.slack.com/client/T04502KQX/CGRATJCCF)
+Content
+Design
+Dev](Open-Role-Template-Dev)
+DevOps
+Marketing
+PM(Open-Role-Template-PM)
+Research
 
-<details><summary>Data</summary>
-
-[#data-science](https://app.slack.com/client/T04502KQX/CGRATJCCF) Community of Practice Slack
+### Template for Message to Post in Community of Practice Slack channel
 ```
-Hi, the [Replace with NAME OF TEAM] has a [Replace with LINK TO NEW ISSUE] posting, which includes details of how to get in touch with us if you are interested.
+Hi, the [Replace with NAME OF TEAM] has a volunteer posting, which includes details of how to get in touch with us if you are interested. [Replace with LINK TO NEW ISSUE]
 ```
-</details> 
-
 
 ### Template for Open Roles posts
 ```
