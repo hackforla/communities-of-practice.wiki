@@ -4,8 +4,8 @@ Open Roles Templates
 * Data
 * Content
 * Design
-* Dev (Engineering)
+* [Dev](Open-Role-Template-Dev) (Engineering)
 * DevOps
-* Marketing (Any recruiting for this role needs to be discussed with Admin first)
+* Marketing
 * PM (Product/Project)
 * Research
