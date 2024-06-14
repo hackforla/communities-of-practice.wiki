@@ -84,7 +84,6 @@ We need volunteer(s) to work on the open issues we have so that we can move the 
 - 
 
 #### Body
-[Replace with PROJECT LOGO]
 **Project Name**: [Replace with NAME OF PROJECT]
 
 **Name of Role**: [Replace with NAME OF ROLE]
