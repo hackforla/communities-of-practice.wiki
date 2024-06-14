@@ -2,7 +2,7 @@ Open Roles Templates
 
 
 ### Community of Practice Slack Channels
-- [#admin](Replace with LINK TO ADMIN COMMUNITY OF PRACTICE LINK)
+- [#admin](https://hackforla.slack.com/archives/C01Q24YF56J)
 - [#data-science](https://app.slack.com/client/T04502KQX/CGRATJCCF)
 - [#engineering](https://hackforla.slack.com/archives/C01CU709SER) (aka dev)
 - [#hfla-fundraising](https://hackforla.slack.com/archives/C01L7K4QJ86)
