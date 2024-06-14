@@ -36,11 +36,11 @@ Hi, the [Replace with NAME OF TEAM] has a [Replace with LINK TO NEW ISSUE] posti
 
 
 ### Other
-* [Admin](Open-Role-Template-Admin)
-* [Content](Open-Role-Template-Content)
-* [Design](Open-Role-Template-Design)
-* [Dev](Open-Role-Template-Dev) (Engineering)
-* [DevOps](Open-Role-Template-DevOps)
-* [Marketing](Open-Role-Template-Marketing)
-* [PM](Open-Role-Template-PM) (Product/Project)
-* [Research](Open-Role-Template-Research)
+* [Admin]
+* [Content]
+* [Design]
+* [Dev](Open-Role-Template-Dev)
+* [DevOps]
+* [Marketing]
+* [PM](Open-Role-Template-PM)
+* [Research]
