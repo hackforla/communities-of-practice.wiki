@@ -98,7 +98,7 @@ We need volunteer(s) to work on the open issues we have so that we can move the 
 - Slack channel link: [#[Replace with NAME OF SLACK CHANNEL]]([Replace with LINK TO YOUR SLACK CHANNEL])
 - Slack name of person to contact in the channel: see who this issue is assigned to and @ message them in the channel above
 
-[Read more about the project](https://www.hackforla.org/projects/[Replace with page name on hackforla.org website)
+[Read more about the project](https://www.hackforla.org/projects/[Replace with page name on hackforla.org)
 ```
 ---
 </details>
