@@ -5,22 +5,20 @@
 ### Template for Data role
 ```
 [Replace with PROJECT LOGO]
-**Project Name**: Hack for LA website
+**Project Name**: [Replace with NAME OF PROJECT]
 
 **Volunteer Opportunity**: [Replace with CUSTOM RECRUITMENT MESSAGE]
 
-**Duration**: On-going
+**Duration**: [Replace with On-going, or SPECIFY DURATION]
 
-**Meeting Times**: Sun 10 am to 12 pm
+**Meeting Times**: [Replace with the MEETING TIMES THAT THIS ROLE MUST ATTEND AND ANY OPTIONAL MEETINGS, MARKING THEM AS OPTIONAL)
 
 **Who to communicate your interest to**
-- Slack channel link: [#hfla-site](https://app.slack.com/client/T04502KQX/C4UM52W93)
+- Slack channel link: [#[Replace with NAME OF SLACK CHANNEL]]([Replace with LINK TO YOUR SLACK CHANNEL])
 - Slack name of person to contact in the channel: see who this issue is assigned to and @ message them in the channel above
 
 [Read more about the project](https://www.hackforla.org/projects/[Replace with page name on hackforla.org website)
 
-#### When we meet:
-   - Sundays at 10:00 -11:00am PST (All Team Meeting)
 ```
 
 ---
