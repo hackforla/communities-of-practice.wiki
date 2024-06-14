@@ -71,18 +71,9 @@ We need volunteer(s) to work on the open issues we have so that we can move the 
 ````
 </details>
 
-
-### Secondary Issue
-Example of Secondary Issue: https://github.com/hackforla/website/issues/6987
-
-Label it should have: `feature: recruiting`
+### Secondary Issue Draft
 
 <details><summary>Recruit volunteers for specific open roles template</summary>
-
-### Template name
-Post an open role
-### About
-Recruit volunteers for specific open roles template
 
 ```
 #### Title
@@ -112,6 +103,23 @@ Recruit volunteers for specific open roles template
 ```
 ---
 </details>
+
+
+### Secondary Issue Template
+Example of Template : https://github.com/hackforla/website/blob/gh-pages/.github/ISSUE_TEMPLATE/post-an-open-role.md
+Example of Secondary Issue: https://github.com/hackforla/website/issues/6987
+
+Label it should have: `feature: recruiting`
+
+#### Template name
+```
+Post an open role
+```
+#### About
+```
+Recruit volunteers for specific open roles template
+```
+
 
 ### Related Resources
 - [Community-of-Practice-Slack-Channels](https://github.com/hackforla/communities-of-practice/wiki/Community-of-Practice-Slack-Channels)
