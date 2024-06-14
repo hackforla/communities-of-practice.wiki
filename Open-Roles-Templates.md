@@ -5,6 +5,8 @@ All teams should have this issue on their repo only once
 
 Example of Primary Issue: https://github.com/hackforla/website/issues/7005
 
+Label it should have: `feature: recruiting`
+
 <details><summary>Recruit volunteers for team open roles template</summary>
 
 ### Title
@@ -67,6 +69,8 @@ We need volunteer(s) to work on the open issues we have so that we can move the 
 
 ### Secondary Issue
 Example of Secondary Issue: https://github.com/hackforla/website/issues/6987
+
+Label it should have: `feature: recruiting`
 
 <details><summary>Recruit volunteers for specific open roles template</summary>
 
