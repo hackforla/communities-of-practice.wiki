@@ -54,7 +54,7 @@ We need volunteer(s) to work on the open issues we have so that we can move the 
    - [ ] Move this issue to the icebox, on the project board
 
 ### Resources/Instructions
-- 1.01 WIKI: https://github.com/hackforla/communities-of-practice/wiki/Open-Roles-Templates
+- 1.01 [Community of Practice WIKI, Open Roles Templates, Secondary Issue](https://github.com/hackforla/communities-of-practice/wiki/Open-Roles-Templates#secondary-issue)
 - 1.02 [Replace with OPEN ROLE TEMPLATE]
 - 1.03 [HfLA: Open Roles board](https://github.com/orgs/hackforla/projects/67)
 - 1.04 Copy to post in CoP Slack Channels when there is an open role
