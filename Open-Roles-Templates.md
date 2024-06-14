@@ -58,10 +58,6 @@ We need volunteer(s) to work on the open issues we have so that we can move the 
 ````
 </details>
 
-### Template for Message to Post in Community of Practice Slack channel
-```
-Hi, the [Replace with NAME OF TEAM] has a volunteer posting, which includes details of how to get in touch with us if you are interested. [Replace with LINK TO NEW ISSUE]
-```
 
 ### Template for Open Roles posts
 
