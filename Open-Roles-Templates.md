@@ -7,6 +7,12 @@ Example of Primary Issue: https://github.com/hackforla/website/issues/3222
 
 <details><summary>Recruit volunteers for team open roles template</summary>
 
+### Title
+```
+Recruit volunteers for team open roles
+```
+
+### Body
 ````
 ### Dependency
 - [ ] need to recruit new team members to website team
