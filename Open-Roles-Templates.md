@@ -6,11 +6,10 @@ Open Roles Templates
 - [#data-science](https://app.slack.com/client/T04502KQX/CGRATJCCF)
 - [#engineering](https://hackforla.slack.com/archives/C01CU709SER) (aka dev)
 - [#hfla-fundraising](https://hackforla.slack.com/archives/C01L7K4QJ86)
-- [#ops](https://hackforla.slack.com/archives/CV7QGL66B) (aka DevOps
+- [#ops](https://hackforla.slack.com/archives/CV7QGL66B) (aka DevOps)
 - [#marketing]
 - [#product-management](https://hackforla.slack.com/archives/C010LNXH2JY) (aka Product/Project)
-- [#revenue]()
-- [#ui-ux]() (Research, Design and Content)
+- [#ui-ux](https://hackforla.slack.com/archives/C017ESHSMNG) (Research, Design and Content)
 
 ### Template for Message to Post in Community of Practice Slack channel
 ```
