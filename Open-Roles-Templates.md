@@ -8,7 +8,7 @@ Open Roles Templates
 - [#ops]() (aka DevOps
 - [#marketing]
 - [#product-management]() (aka Product/Project)
-- [#ui-ux](Research, Design and Content]
+- [#ui-ux]() (Research, Design and Content)
 
 ### Template for Message to Post in Community of Practice Slack channel
 ```
