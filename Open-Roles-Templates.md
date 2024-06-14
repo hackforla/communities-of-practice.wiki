@@ -1,8 +1,8 @@
 Open Roles Templates
 
 * [Admin](Open-Role-Template-Admin)
-* Data
-* Content
+* [Data](Open-Role-Template-Data)
+* [Content](Open-Role-Template-Content)
 * Design
 * [Dev](Open-Role-Template-Dev) (Engineering)
 * DevOps
