@@ -1,5 +1,10 @@
 ## Open Roles Templates
 
+### Labels
+All Role Labels at Hack for LA will have to be rationalized so that they are the same on each project
+- role: back end/devOps
+- more to come
+
 ### Primary Issue
 All teams should have this issue on their repo only once
 
