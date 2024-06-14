@@ -3,7 +3,7 @@
 ### Primary Issue
 All teams should have this issue on their repo only once
 
-Example of Primary Issue: https://github.com/hackforla/website/issues/3222
+Example of Primary Issue: https://github.com/hackforla/website/issues/7005
 
 <details><summary>Recruit volunteers for team open roles template</summary>
 
