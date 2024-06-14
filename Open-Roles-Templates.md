@@ -1,10 +1,11 @@
 Open Roles Templates
 
 
-### Data
+### Slack Messages
 
-<details><summary>Slack message</summary>
+<details><summary>Data</summary>
 
+[#data-science Community of Practice Slack link](https://app.slack.com/client/T04502KQX/CGRATJCCF)
 ```
 Hi, the [Replace with NAME OF TEAM] has a [Replace with LINK TO NEW ISSUE] posting, which includes details of how to get in touch with us if you are interested.
 ```
