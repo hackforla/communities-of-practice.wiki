@@ -4,13 +4,11 @@ Open Roles Templates
 ### Community of Practice Slack Channels
 - [#admin](Replace with LINK TO ADMIN COMMUNITY OF PRACTICE LINK)
 - [#data-science](https://app.slack.com/client/T04502KQX/CGRATJCCF)
-- [Content]
-- [Design]
-- [Dev](Open-Role-Template-Dev)
-- [DevOps]
-- [Marketing]
-- [PM](Open-Role-Template-PM)
-- [Research]
+- [#engineering]() (aka dev)
+- [#ops]() (aka DevOps
+- [#marketing]
+- [#product-management]() (aka Product/Project)
+- [#ui-ux](Research, Design and Content]
 
 ### Template for Message to Post in Community of Practice Slack channel
 ```
