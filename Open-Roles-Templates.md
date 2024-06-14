@@ -29,7 +29,7 @@ Hi, the [Replace with NAME OF TEAM] has a [Replace with LINK TO NEW ISSUE] posti
 - Slack name of person to contact in the channel: see who this issue is assigned to and @ message them in the channel above
 
 [Read more about the project](https://www.hackforla.org/projects/[Replace with page name on hackforla.org website)
-
+```
 
 
 
