@@ -4,10 +4,11 @@ Open Roles Templates
 ### Community of Practice Slack Channels
 - [#admin](Replace with LINK TO ADMIN COMMUNITY OF PRACTICE LINK)
 - [#data-science](https://app.slack.com/client/T04502KQX/CGRATJCCF)
-- [#engineering]() (aka dev)
-- [#ops]() (aka DevOps
+- [#engineering](https://hackforla.slack.com/archives/C01CU709SER) (aka dev)
+- [#hfla-fundraising](https://hackforla.slack.com/archives/C01L7K4QJ86)
+- [#ops](https://hackforla.slack.com/archives/CV7QGL66B) (aka DevOps
 - [#marketing]
-- [#product-management]() (aka Product/Project)
+- [#product-management](https://hackforla.slack.com/archives/C010LNXH2JY) (aka Product/Project)
 - [#revenue]()
 - [#ui-ux]() (Research, Design and Content)
 
