@@ -7,3 +7,11 @@
 - [#hfla-marketing](https://hackforla.slack.com/archives/C050L8Z5K)
 - [#product-management](https://hackforla.slack.com/archives/C010LNXH2JY) (aka Product/Project)
 - [#ui-ux](https://hackforla.slack.com/archives/C017ESHSMNG) (Research, Design and Content)
+
+
+
+### Template for Message to Post in Community of Practice Slack channel
+If you are posting about an open role, this is the recommended text
+```
+Hi, the [Replace with NAME OF TEAM] has a volunteer posting, which includes details of how to get in touch with us if you are interested. [Replace with LINK TO NEW ISSUE]
+```
