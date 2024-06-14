@@ -6,6 +6,6 @@ Open Roles Templates
 * [Design](Open-Role-Template-Design)
 * [Dev](Open-Role-Template-Dev) (Engineering)
 * [DevOps](Open-Role-Template-DevOps)
-* Marketing
-* PM (Product/Project)
-* Research
+* [Marketing](Open-Role-Template-Marketing)
+* [PM](Open-Role-Template-PM) (Product/Project)
+* [Research](Open-Role-Template-Research)
