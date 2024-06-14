@@ -87,3 +87,6 @@ Hi, the [Replace with NAME OF TEAM] has a volunteer posting, which includes deta
 
 [Read more about the project](https://www.hackforla.org/projects/[Replace with page name on hackforla.org website)
 ```
+---
+
+- [Community-of-Practice-Slack-Channels](https://github.com/hackforla/communities-of-practice/wiki/Community-of-Practice-Slack-Channels)
