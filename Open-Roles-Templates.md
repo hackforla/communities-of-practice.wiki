@@ -92,4 +92,5 @@ Example of Secondary Issue: https://github.com/hackforla/website/issues/6987
 ---
 </details>
 
+### Related Resources
 - [Community-of-Practice-Slack-Channels](https://github.com/hackforla/communities-of-practice/wiki/Community-of-Practice-Slack-Channels)
