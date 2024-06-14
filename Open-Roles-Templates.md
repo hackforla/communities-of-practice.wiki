@@ -59,7 +59,7 @@ We need volunteer(s) to work on the open issues we have so that we can move the 
 </details>
 
 
-### Secondary Issue templates
+### Secondary Issue
 
 ```
 #### Title
