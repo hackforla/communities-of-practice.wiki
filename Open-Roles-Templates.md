@@ -6,8 +6,6 @@ All teams should have this issue on their repo only once
 <details><summary>Recruit volunteers for team open roles draft</summary>
 
 ````
-#### latest draft
-
 ### Dependency
 - [ ] need to recruit new team members to website team
 
@@ -60,6 +58,7 @@ We need volunteer(s) to work on the open issues we have so that we can move the 
 
 
 ### Secondary Issue
+- Example of Secondary Issue: https://github.com/hackforla/website/issues/6987
 
 ```
 #### Title
