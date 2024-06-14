@@ -15,9 +15,9 @@
 
 **Who to communicate your interest to**
 - Slack channel link: [#hfla-site](https://app.slack.com/client/T04502KQX/C4UM52W93)
-- Slack name of person to contact in the channel: [Replace with YOUR SLACK NAME]
+- Slack name of person to contact in the channel: see who this issue is assigned to and @ message them in the channel above
 
-[Read more about the project](https://www.hackforla.org/projects/website)
+[Read more about the project](https://www.hackforla.org/projects/[Replace with page name on hackforla.org website)
 
 #### When we meet:
    - Sundays at 10:00 -11:00am PST (All Team Meeting)
