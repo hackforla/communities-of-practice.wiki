@@ -18,7 +18,9 @@ Hi, the [Replace with NAME OF TEAM] has a volunteer posting, which includes deta
 
 ### Template for Open Roles posts
 #### Title
+```
 [Replace with PROJECT INITIALS]: Open Role for: [Replace with NAME OF ROLE]
+```
 
 #### Body
 ```
