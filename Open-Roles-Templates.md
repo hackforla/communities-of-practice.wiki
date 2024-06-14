@@ -2,7 +2,8 @@ Open Roles Templates
 
 ### Primary Issue
 All teams should have this issue on their repo only once
-- Example of Primary Issue: https://github.com/hackforla/website/issues/3222
+
+Example of Primary Issue: https://github.com/hackforla/website/issues/3222
 
 <details><summary>Recruit volunteers for team open roles template</summary>
 
@@ -59,7 +60,7 @@ We need volunteer(s) to work on the open issues we have so that we can move the 
 
 
 ### Secondary Issue
-- Example of Secondary Issue: https://github.com/hackforla/website/issues/6987
+Example of Secondary Issue: https://github.com/hackforla/website/issues/6987
 
 <details><summary>Recruit volunteers for specific open roles template</summary>
 
