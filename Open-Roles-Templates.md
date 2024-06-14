@@ -4,7 +4,7 @@ Open Roles Templates
 All teams should have this issue on their repo only once
 - Example of Primary Issue: https://github.com/hackforla/website/issues/3222
 
-<details><summary>Recruit volunteers for team open roles draft</summary>
+<details><summary>Recruit volunteers for team open roles template</summary>
 
 ````
 ### Dependency
@@ -61,6 +61,8 @@ We need volunteer(s) to work on the open issues we have so that we can move the 
 ### Secondary Issue
 - Example of Secondary Issue: https://github.com/hackforla/website/issues/6987
 
+<details><summary>Recruit volunteers for specific open roles template</summary>
+
 ```
 #### Title
 [Replace with PROJECT INITIALS]: Open Role for: [Replace with NAME OF ROLE]
@@ -87,5 +89,6 @@ We need volunteer(s) to work on the open issues we have so that we can move the 
 [Read more about the project](https://www.hackforla.org/projects/[Replace with page name on hackforla.org website)
 ```
 ---
+</details>
 
 - [Community-of-Practice-Slack-Channels](https://github.com/hackforla/communities-of-practice/wiki/Community-of-Practice-Slack-Channels)
