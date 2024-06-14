@@ -22,7 +22,7 @@ Recruit volunteers for team open roles
 ### Body
 ````
 ### Dependency
-- [ ] need to recruit new team members to website team
+- [ ] need to recruit new team members to [Replace with NAME OF TEAM] team
 
 ### Overview
 We need volunteer(s) to work on the open issues we have so that we can move the project forward.
