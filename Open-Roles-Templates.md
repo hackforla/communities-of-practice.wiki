@@ -2,6 +2,7 @@ Open Roles Templates
 
 ### Primary Issue
 All teams should have this issue on their repo only once
+- Example of Primary Issue: https://github.com/hackforla/website/issues/3222
 
 <details><summary>Recruit volunteers for team open roles draft</summary>
 
