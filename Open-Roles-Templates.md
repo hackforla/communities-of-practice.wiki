@@ -79,9 +79,15 @@ Label it should have: `feature: recruiting`
 
 <details><summary>Recruit volunteers for specific open roles template</summary>
 
+### Template name
+Post an open role
+### About
+Recruit volunteers for specific open roles template
+
 ```
 #### Title
 [Replace with PROJECT INITIALS]: Open Role for: [Replace with NAME OF ROLE]
+
 
 ### Issue
 - 
