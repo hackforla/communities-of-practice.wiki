@@ -122,3 +122,4 @@ Recruit volunteers for specific open roles template
 
 ### Related Resources
 - [Community-of-Practice-Slack-Channels](https://github.com/hackforla/communities-of-practice/wiki/Community-of-Practice-Slack-Channels)
+- [All Legacy Open Role boards](https://github.com/hackforla/communities-of-practice)
