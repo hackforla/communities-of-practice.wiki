@@ -86,7 +86,7 @@ We need volunteer(s) to work on the open issues we have so that we can move the 
 #### Body
 **Project Name**: [Replace with NAME OF PROJECT]
 
-**Name of Role**: [Replace with NAME OF ROLE]
+**About**: [Replace with a brief introduction to your project]
 
 **Volunteer Opportunity**: [Replace with CUSTOM RECRUITMENT MESSAGE]
 
